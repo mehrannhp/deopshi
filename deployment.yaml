@@ -14,7 +14,8 @@ spec:
       labels:
         app: hello-kube
     spec:
-      nodeName: node02
+      
       containers:
         - name: web
+
           image: aaghamohammadi/hello_kube:1.0.0
