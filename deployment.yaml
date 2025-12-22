@@ -5,6 +5,8 @@ metadata:
   name: hello-kube
 
 spec:
+spec:
+  replicas : 5
   selector:
     matchLabels:
       app: hello-kube
@@ -19,3 +21,4 @@ spec:
         - name: web
 
           image: aaghamohammadi/hello_kube:1.0.0
+
